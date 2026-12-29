@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "AI Token Meter (estimate)",
+  "version": "0.5.0",
+  "permissions": ["storage", "alarms", "notifications"],
+  "background": {"service_worker": "background.js"},
+  "icons": {"128": "icon.png"},
+  "web_accessible_resources": [{"resources": ["logo.png"], "matches": ["https://claude.ai/*", "https://chatgpt.com/*"]}],
+  "content_scripts": [{"matches": ["https://claude.ai/*", "https://chatgpt.com/*"], "js": ["content.js"], "run_at": "document_idle"}]
+}
