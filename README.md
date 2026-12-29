@@ -5,15 +5,15 @@
 A browser extension that **estimates** token usage on claude.ai and chatgpt.com.
 
 <p align="center">
-  <img src="images/promo.png" alt="AI Token Meter for ChatGPT and Claude" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Manifest-V3-blue?logo=googlechrome&logoColor=white" alt="Manifest V3" />
   <img src="https://img.shields.io/badge/Version-0.5.0-2ea44f" alt="Version 0.5.0" />
   <img src="https://img.shields.io/badge/AI%20Platforms-ChatGPT%20%2B%20Claude-7c3aed" alt="ChatGPT and Claude" />
   <img src="https://img.shields.io/badge/Storage-Local%20only-16a34a" alt="Local storage" />
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License" />
+</p>
+
+<p align="center">
+  <img src="images/promo.png" alt="AI Token Meter for ChatGPT and Claude" />
 </p>
 
 ## Features
